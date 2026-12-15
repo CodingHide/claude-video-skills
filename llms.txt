@@ -1,0 +1,13 @@
+# claude-video-skills
+
+> Free open-source Claude Code skills (SKILL.md) for making YouTube Shorts, TikToks and Reels with AI: clip podcasts into vertical Shorts, and make Roblox-style animated shorts in code with three.js. MIT licensed, runs locally, $0 per video.
+
+## Skills
+- [podcast-to-shorts](skills/podcast-to-shorts/SKILL.md): podcast/interview → 9:16 Shorts with captions, text-behind-speaker hook, face tracking, motion-graphic pops, ducked music, 4 QA review gates; never cuts a speaker mid-sentence.
+- [roblox-shorts](skills/roblox-shorts/SKILL.md): 20 to 30 s Roblox-style "family reacts" animated shorts built with three.js, headless Chrome and ffmpeg; no AI video model needed.
+
+## Install
+Copy `skills/*` into `~/.claude/skills/` and restart Claude Code.
+
+## Related
+- VideoHub (https://github.com/TensaikunYT/Videohub): local preview, review notes and render queue for videos written as code.
