@@ -12,6 +12,7 @@ Each one is a plain `SKILL.md` folder. Drop it into Claude Code and just ask for
 |---|---|---|
 | [podcast-to-shorts](skills/podcast-to-shorts) | "Find the best 3 moments in my episode and make Shorts." | Vertical Shorts, TikToks and Reels with captions, text behind the speaker, music under the voice and a ready title and description |
 | [roblox-shorts](skills/roblox-shorts) | "Make a Roblox short: When Mom sees a cockroach." | A 20 to 30 second Roblox style animated family short, built in three.js, with no paid video model |
+| [big-video-uploader](skills/big-video-uploader) | "Upload my-short.mp4 to YouTube and X and schedule it for 8 AM." | Large local videos uploaded and scheduled through the browser Claude controls, even when the file is too big for chat or the site blocks the usual way |
 
 Both work with Claude Code, Claude skills on claude.ai, and other agents that read `SKILL.md` (OpenCode, Codex). I run them on a Mac.
 
