@@ -11,7 +11,7 @@ cp -r podcast-to-shorts ~/.claude/skills/
 Then ask Claude Code: *"Find the best 3 moments in ~/Downloads/episode.mp4 and make Shorts."*
 
 ## Requirements
-ffmpeg, Python 3.10+ (opencv-python, mediapipe, numpy, scipy), an offline ASR (sherpa-onnx or whisper), Node 22+ and Chrome/Playwright for rendering. Optional: [VideoHub](https://github.com/TensaikunYT/Videohub) to preview and render.
+ffmpeg, Python 3.10+ (opencv-python, mediapipe, numpy, scipy), an offline ASR (sherpa-onnx or whisper), Node 22+ and Chrome/Playwright for rendering. Optional: [TryCut](https://github.com/CodingHide/trycut) to preview and render.
 
 This skill is a method (instructions), not a fixed script: Claude writes the code for each Short, so every video looks different.
 

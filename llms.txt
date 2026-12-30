@@ -11,4 +11,4 @@
 Copy `skills/*` into `~/.claude/skills/` and restart Claude Code.
 
 ## Related
-- VideoHub (https://github.com/TensaikunYT/Videohub): local preview, review notes and render queue for videos written as code.
+- TryCut (https://github.com/CodingHide/trycut): free Mac app to preview videos written as code, click a mistake, type the fix, and render once.

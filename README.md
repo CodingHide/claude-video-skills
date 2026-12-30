@@ -16,6 +16,8 @@ Each one is a plain `SKILL.md` folder. Drop it into Claude Code and just ask for
 
 Both work with Claude Code, Claude skills on claude.ai, and other agents that read `SKILL.md` (OpenCode, Codex). I run them on a Mac.
 
+**Want to watch and fix the videos before rendering?** Use [TryCut](https://github.com/CodingHide/trycut), our free app for that.
+
 ## Install in one minute
 
 ```bash

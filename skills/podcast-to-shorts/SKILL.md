@@ -56,7 +56,7 @@ Act as one senior social media manager + video editor who owns the result. Work 
 Every Short gets a new caption style, motion-graphic plates and transitions, at least 50% different from your last Short and from common Shorts styles. Only brand colours stay. Keep a log of what each Short used and check it first. Add real human value (an original take or breakdown), not just a reposted clip.
 
 ## Render
-- Build the edit as a page that draws any frame in code (`window.renderOut(t)`), preview it (e.g. in VideoHub), render with headless Chrome + ffmpeg only after approval.
+- Build the edit as a page that draws any frame in code (`window.renderOut(t)`), preview it (e.g. in TryCut), render with headless Chrome + ffmpeg only after approval.
 - Read the duration from the project file, never from a default; check frames = duration × fps and the final MP4 length before publishing.
 - Upload copy: two-pass H.264 ~1.5 to 2 Mbps with `+faststart`.
 
